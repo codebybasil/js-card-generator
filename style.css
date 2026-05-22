@@ -1,0 +1,507 @@
+    :root {
+      --navy: #1a2a5e;
+      --blue: #2563eb;
+      --light-blue: #eff6ff;
+      --border: #d1d5db;
+      --text-dark: #1e293b;
+      --text-gray: #6b7280;
+      --white: #ffffff;
+      --shadow: 0 4px 24px rgba(37, 99, 235, 0.10);
+    }
+
+    * {
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f0f4ff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 15px;
+    }
+
+
+    /* MAIN CARD  */
+    #form-wrapper {
+      background: var(--white);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 36px 32px;
+      max-width: 520px;
+      width: 100%;
+    }
+
+ 
+    /* HEADER SECTION */
+    #form-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    #header-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 20px;
+    }
+
+    #header-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0;
+    }
+
+    #header-subtitle {
+      font-size: 13px;
+      color: var(--text-gray);
+      margin: 2px 0 0 0;
+    }
+
+
+    /* SECTION LABEL */
+    .section-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--light-blue);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+
+     /* FORM LABELS */
+    .form-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-dark);
+      margin-bottom: 5px;
+    }
+
+    /* STARS */
+    .required-star {
+      color: #ef4444;
+      margin-left: 2px;
+    }
+
+     /* FORM INPUT  */
+    .form-control,
+    .form-select {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      color: var(--text-dark);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+      background: var(--white);
+      outline: none;
+    }
+
+    .form-control::placeholder {
+      color: #b0b8c9;
+    }
+
+    .hide {
+      display: none;
+    }
+
+    /* PHOTO UPLOAD BOX */
+    #photo-upload-box {
+      border: 2px dashed var(--border);
+      border-radius: 10px;
+      padding: 24px 16px;
+      text-align: center;
+      background: #f8fafc;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    #photo-upload-box:hover {
+      border-color: var(--blue);
+      background: var(--light-blue);
+    }
+
+    #photo-upload-box .upload-icon {
+      font-size: 28px;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+
+    #photo-upload-box p {
+      font-size: 12px;
+      color: var(--text-gray);
+      margin: 0;
+    }
+
+    #photo-upload-box .upload-main-text {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-dark);
+      margin-bottom: 2px;
+    }
+
+    /* hidden real file input */
+    #photo-input {
+      display: none;
+    }
+
+    /* photo preview inside upload box */
+    #photo-preview-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--blue);
+      margin-bottom: 8px;
+      display: none;
+    }
+
+    /* =====================
+       GENERATE BUTTON
+    ===================== */
+    #generate-btn {
+      width: 100%;
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 10px;
+      padding: 13px;
+      margin-top: 8px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      letter-spacing: 0.03em;
+    }
+
+    #generate-btn:hover {
+      background: var(--blue);
+      transform: translateY(-1px);
+    }
+
+    #generate-btn:active {
+      transform: translateY(0);
+    }
+
+    /* =====================
+       RESET LINK
+    ===================== */
+    #reset-link {
+      font-size: 12px;
+      color: var(--text-gray);
+      text-decoration: none;
+      float: right;
+      margin-top: 4px;
+    }
+
+    #reset-link:hover {
+      color: var(--blue);
+    }
+
+    /* =====================
+       HELPER TEXT
+    ===================== */
+    .form-text {
+      font-size: 11px;
+      color: var(--text-gray);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* ── CARD WRAPPER ── */
+    .card {
+      width: 360px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(37, 99, 235, 0.18);
+      background: var(--white);
+    }
+
+    /* ── TOP HEADER STRIP ── */
+    .card-header {
+      background: var(--navy);
+      padding: 22px 24px 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* decorative circle behind header */
+    .card-header::before {
+      content: '';
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: rgba(37, 99, 235, 0.25);
+      top: -60px;
+      right: -40px;
+    }
+    .card-header::after {
+      content: '';
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: rgba(255,255,255, 0.07);
+      bottom: -30px;
+      left: 20px;
+    }
+
+    .org-name {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 1px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .org-tagline {
+      font-size: 10px;
+      color: rgba(255,255,255,0.65);
+      font-weight: 400;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 2px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-type-badge {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--blue);
+      color: var(--white);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── BLUE DIVIDER LINE ── */
+    .divider-bar {
+      height: 5px;
+      background: linear-gradient(90deg, var(--blue), #60a5fa);
+    }
+
+    /* ── PHOTO + NAME SECTION ── */
+    .photo-section {
+      background: var(--light-blue);
+      padding: 24px 24px 16px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .photo-circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid var(--blue);
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* placeholder icon when no photo */
+    .photo-placeholder {
+      font-size: 36px;
+      color: var(--blue);
+      line-height: 1;
+    }
+
+    .student-name {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .student-course {
+      font-size: 11px;
+      color: var(--blue);
+      font-weight: 600;
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .student-campus {
+      font-size: 11px;
+      color: var(--text-gray);
+      margin-top: 3px;
+    }
+
+    /* ── INFO ROWS ── */
+    .info-section {
+      padding: 16px 24px 8px;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .info-label {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--text-gray);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      min-width: 90px;
+    }
+
+    .info-value {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-dark);
+      text-align: right;
+      flex: 1;
+    }
+
+    /* ── STUDENT ID NUMBER ── */
+    .id-strip {
+      background: var(--navy);
+      margin: 12px 24px 0;
+      border-radius: 10px;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .id-strip-label {
+      font-size: 9px;
+      color: rgba(255,255,255,0.6);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .id-strip-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 2px;
+    }
+
+    /* ── BARCODE LOOK (pure CSS) ── */
+    .barcode-section {
+      padding: 14px 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .barcode {
+      display: flex;
+      gap: 2px;
+      align-items: flex-end;
+      height: 36px;
+    }
+
+    .barcode span {
+      display: inline-block;
+      background: var(--navy);
+      border-radius: 1px;
+    }
+
+    /* alternating bar widths & heights for barcode look */
+    .barcode span:nth-child(odd)  { width: 2px; height: 36px; }
+    .barcode span:nth-child(even) { width: 1px; height: 26px; }
+    .barcode span:nth-child(3n)   { width: 3px; height: 36px; }
+    .barcode span:nth-child(5n)   { width: 1px; height: 18px; }
+    .barcode span:nth-child(7n)   { width: 2px; height: 30px; }
+
+    .barcode-number {
+      font-size: 9px;
+      color: var(--text-gray);
+      letter-spacing: 3px;
+    }
+
+    /* ── FOOTER STRIP ── */
+    .card-footer {
+      background: var(--blue);
+      padding: 8px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-text {
+      font-size: 9px;
+      color: rgba(255,255,255,0.8);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .footer-logo {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 1px;
+    }
+
+
+  
